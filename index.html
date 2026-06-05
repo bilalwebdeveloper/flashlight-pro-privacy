@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Flashlight Pro</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #0A0C10;
+      color: #E0E0E0;
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, #111318 0%, #1A1D24 100%);
+      border-bottom: 1px solid #FFD00025;
+      padding: 40px 16px 32px;
+      text-align: center;
+    }
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .logo-icon {
+      width: 48px; height: 48px;
+      background: #FFD000;
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px;
+    }
+    .logo-name {
+      font-size: 26px;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: 0.3px;
+    }
+    .logo-name span { color: #FFD000; }
+    header p {
+      color: #888;
+      font-size: 13px;
+      margin-top: 6px;
+    }
+
+    /* ── Main container ── */
+    main {
+      max-width: 780px;
+      margin: 40px auto 0;
+    }
+
+    /* ── Summary card ── */
+    .summary-card {
+      background: #FFD00012;
+      border: 1px solid #FFD00030;
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 36px;
+    }
+    .summary-card h2 {
+      color: #FFD000;
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 16px;
+    }
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+    .summary-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .summary-icon {
+      font-size: 20px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .summary-text strong {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+    .summary-text span {
+      font-size: 12px;
+      color: #888;
+    }
+
+    /* ── Sections ── */
+    section {
+      background: #13161C;
+      border: 1px solid #1E2128;
+      border-radius: 14px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    section h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #1E2128;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    section h2 .icon {
+      font-size: 18px;
+    }
+    p { color: #B0B0B0; font-size: 14px; margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    /* ── Permission table ── */
+    .perm-table { width: 100%; border-collapse: collapse; margin-top: 4px; }
+    .perm-table th {
+      text-align: left;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: #555;
+      padding: 0 12px 10px 0;
+    }
+    .perm-table td {
+      font-size: 13px;
+      color: #B0B0B0;
+      padding: 10px 12px 10px 0;
+      border-top: 1px solid #1E2128;
+      vertical-align: top;
+    }
+    .perm-table td:first-child {
+      font-weight: 600;
+      color: #FFFFFF;
+      white-space: nowrap;
+      padding-right: 20px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 20px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-left: 6px;
+    }
+    .badge-safe { background: #1A3326; color: #4CAF50; }
+    .badge-never { background: #1A1A2E; color: #6C7AC9; }
+
+    /* ── Data table ── */
+    .data-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 11px 0;
+      border-bottom: 1px solid #1E2128;
+      font-size: 13px;
+    }
+    .data-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .data-row-label { color: #B0B0B0; }
+    .data-val-no {
+      color: #4CAF50;
+      font-weight: 700;
+      font-size: 12px;
+    }
+
+    /* ── Links ── */
+    a { color: #FFD000; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Contact ── */
+    .contact-box {
+      background: #1A1D24;
+      border-radius: 10px;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .contact-icon { font-size: 28px; }
+    .contact-text strong {
+      display: block;
+      font-size: 14px;
+      color: #FFFFFF;
+      margin-bottom: 2px;
+    }
+    .contact-text span { font-size: 13px; color: #888; }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding-top: 32px;
+      font-size: 12px;
+      color: #444;
+    }
+    footer strong { color: #666; }
+
+    @media (max-width: 480px) {
+      header { padding: 28px 16px 24px; }
+      .logo-name { font-size: 22px; }
+      section { padding: 20px 16px; }
+      .summary-card { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── Header ── -->
+  <header>
+    <div class="logo">
+      <div class="logo-icon">🔦</div>
+      <div class="logo-name">Flash Light <span>Pro</span></div>
+    </div>
+    <p>Privacy Policy &nbsp;·&nbsp; Last updated: June 5, 2026</p>
+  </header>
+
+  <main>
+
+    <!-- ── Quick summary ── -->
+    <div class="summary-card">
+      <h2>Quick Summary</h2>
+      <div class="summary-grid">
+        <div class="summary-item">
+          <div class="summary-icon">🚫</div>
+          <div class="summary-text">
+            <strong>No data collected</strong>
+            <span>We collect nothing about you</span>
+          </div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-icon">📵</div>
+          <div class="summary-text">
+            <strong>No data shared</strong>
+            <span>Nothing is sold or sent to third parties</span>
+          </div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-icon">📱</div>
+          <div class="summary-text">
+            <strong>Stays on your device</strong>
+            <span>All settings are stored locally</span>
+          </div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-icon">🔒</div>
+          <div class="summary-text">
+            <strong>No account required</strong>
+            <span>Use the app anonymously</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Introduction ── -->
+    <section>
+      <h2><span class="icon">📄</span> Introduction</h2>
+      <p>
+        Flashlight Pro ("the App", "we", "us") is an Android utility application developed for Google Play. This Privacy Policy explains how the App handles information when you use it.
+      </p>
+      <p>
+        By using Flashlight Pro, you agree to the practices described in this policy. If you do not agree, please uninstall the App.
+      </p>
+    </section>
+
+    <!-- ── Data collected ── -->
+    <section>
+      <h2><span class="icon">🗄️</span> Information We Collect</h2>
+      <p>Flashlight Pro does <strong style="color:#fff">not</strong> collect, store, or transmit any personal information. The table below covers every data category Google Play requires us to disclose:</p>
+
+      <div class="data-row"><span class="data-row-label">Name or contact info</span><span class="data-val-no">Not collected</span></div>
+      <div class="data-row"><span class="data-row-label">Location data</span><span class="data-val-no">Not collected</span></div>
+      <div class="data-row"><span class="data-row-label">Phone or SMS content</span><span class="data-val-no">Not collected</span></div>
+      <div class="data-row"><span class="data-row-label">Notification content</span><span class="data-val-no">Not collected</span></div>
+      <div class="data-row"><span class="data-row-label">Photos or media</span><span class="data-val-no">Not collected</span></div>
+      <div class="data-row"><span class="data-row-label">Device identifiers</span><span class="data-val-no">Not collected by us</span></div>
+      <div class="data-row"><span class="data-row-label">Usage analytics</span><span class="data-val-no">Not collected</span></div>
+      <div class="data-row"><span class="data-row-label">Crash reports</span><span class="data-val-no">Not collected</span></div>
+    </section>
+
+    <!-- ── Permissions ── -->
+    <section>
+      <h2><span class="icon">🔐</span> Permissions Explained</h2>
+      <p>The App requests the following Android permissions. Each is used only for the stated purpose — nothing more.</p>
+
+      <table class="perm-table">
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Why it is needed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>CAMERA <span class="badge badge-safe">Safe</span></td>
+            <td>Controls the device LED flashlight only. No photos, videos, or images are ever captured, accessed, or stored.</td>
+          </tr>
+          <tr>
+            <td>READ_PHONE_STATE <span class="badge badge-safe">Safe</span></td>
+            <td>Detects when an incoming call begins so the flash alert can fire. The caller's number, identity, and call duration are never read or stored.</td>
+          </tr>
+          <tr>
+            <td>Notification Access <span class="badge badge-safe">Safe</span></td>
+            <td>Detects when a notification arrives from apps you choose, so a flash alert can fire. The content, sender, or text of any notification is never read, logged, or transmitted.</td>
+          </tr>
+          <tr>
+            <td>FOREGROUND_SERVICE <span class="badge badge-never">Auto-granted</span></td>
+            <td>Keeps the flashlight and alert services running in the background with a visible notification. Required by Android for reliable background operation.</td>
+          </tr>
+          <tr>
+            <td>RECEIVE_BOOT_COMPLETED <span class="badge badge-never">Auto-granted</span></td>
+            <td>Restarts the notification flash service after your device reboots, so you do not have to reconfigure the app manually.</td>
+          </tr>
+          <tr>
+            <td>WAKE_LOCK <span class="badge badge-never">Auto-granted</span></td>
+            <td>Keeps the CPU briefly awake while a flash alert fires, so the alert completes reliably when the screen is off.</td>
+          </tr>
+          <tr>
+            <td>INTERNET <span class="badge badge-never">Auto-granted</span></td>
+            <td>Required by Google AdMob to load banner advertisements in the free version of the App. No personal data is sent over this connection by us.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ── Advertising ── -->
+    <section>
+      <h2><span class="icon">📢</span> Advertising (AdMob)</h2>
+      <p>
+        The free version of Flashlight Pro displays banner advertisements served by <strong style="color:#fff">Google AdMob</strong>. AdMob is operated by Google LLC and may use device advertising identifiers (Android Advertising ID) to serve relevant ads.
+      </p>
+      <p>
+        We do not control the data collected by AdMob. Please review Google's privacy practices:
+      </p>
+      <p>
+        &rarr; <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a><br>
+        &rarr; <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">How Google uses data in AdMob</a>
+      </p>
+      <p>
+        You can opt out of personalised ads at any time via <strong style="color:#fff">Android Settings → Google → Ads → Delete advertising ID</strong>.
+      </p>
+    </section>
+
+    <!-- ── Data storage ── -->
+    <section>
+      <h2><span class="icon">💾</span> Data Storage & Retention</h2>
+      <p>
+        All app preferences (enabled apps for flash alerts, theme, strobe speed, etc.) are stored <strong style="color:#fff">locally on your device</strong> using Android's SharedPreferences and DataStore APIs. This data never leaves your device.
+      </p>
+      <p>
+        Uninstalling the App permanently removes all locally stored preferences.
+      </p>
+    </section>
+
+    <!-- ── Third parties ── -->
+    <section>
+      <h2><span class="icon">🤝</span> Third-Party Services</h2>
+      <p>Flashlight Pro uses only the following third-party service:</p>
+      <div class="data-row">
+        <span class="data-row-label"><strong style="color:#fff">Google AdMob</strong> — banner advertising</span>
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" style="font-size:12px; white-space:nowrap;">Privacy Policy →</a>
+      </div>
+      <p style="margin-top:14px">We do not use Firebase, Analytics, Crashlytics, or any other tracking or analytics service.</p>
+    </section>
+
+    <!-- ── Children ── -->
+    <section>
+      <h2><span class="icon">👶</span> Children's Privacy</h2>
+      <p>
+        Flashlight Pro is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information through the App, please contact us and we will take steps to delete it.
+      </p>
+    </section>
+
+    <!-- ── Changes ── -->
+    <section>
+      <h2><span class="icon">🔄</span> Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated "Last updated" date at the top. Continued use of the App after changes constitutes acceptance of the updated policy.
+      </p>
+    </section>
+
+    <!-- ── Contact ── -->
+    <section>
+      <h2><span class="icon">✉️</span> Contact Us</h2>
+      <p>If you have any questions or concerns about this Privacy Policy, please reach out:</p>
+      <div class="contact-box">
+        <div class="contact-icon">📧</div>
+        <div class="contact-text">
+          <strong>Email Support</strong>
+          <span><a href="mailto:bilal.webdeveloper433@gmail.com">bilal.webdeveloper433@gmail.com</a></span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><strong>Flashlight Pro — LED &amp; Blink</strong></p>
+    <p style="margin-top:6px">Package: com.flashlightpro &nbsp;·&nbsp; &copy; 2026 Flashlight Pro. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
